@@ -1,1 +1,19 @@
-{}
+{
+    "ExcludeByDDNS": {
+        "CurrentExcludedIp": "Din aktuelt udelukkede IP-adresse er: %1$s (seneste opdatering: %2$s)",
+        "DDNSSettings": "DDNS-indstillinger",
+        "DDNSSettingsDescription": "Indstillinger til at udelukke din dynamiske IP-adresse.",
+        "DDNSStatus": "DDNS-status",
+        "DDNSUpdateExclusion": "Brug en DDNS-opdatering til at opdatere den udelukkede IP-adresse",
+        "DDNSUpdateExclusionDesc": "Brug følgende URL til at udelukke din dynamiske IP-adresse ved hjælp af en DDNS-opdatering:",
+        "DDNSUpdateExclusionDesc2": "Det er ikke nødvendigt at angive værtsnavn, brugernavn eller adgangskode. Lad felterne være tomme, eller indtast noget vilkårligt, hvis en værdi er påkrævet.",
+        "Hostname": "Værtsnavn",
+        "HostnameError": "Kan ikke slå IP-adressen for det angivne værtsnavn op",
+        "HostnameExclusion": "Udeluk IP-adressen for et automatisk opdateret værtsnavn",
+        "HostnameExclusionDesc": "Hvis du allerede bruger en DDNS-opdatering til at opdatere et bestemt værtsnavn, kan du bruge dette værtsnavn til at udelukke dets IP-adresse.",
+        "HostnameExclusionDesc2": "Opdateringen slår værtsnavnets IP-adresse op hver time",
+        "NoExclusionsSet": "Der er ikke konfigureret nogen IP-udelukkelser.",
+        "NoIpExcluded": "Du har endnu ikke udelukket nogen IP-adresse.",
+        "PluginDescription": "Dette plugin lader dig udelukke en IP-adresse dynamisk ved hjælp af en DDNS-opdatering"
+    }
+}
