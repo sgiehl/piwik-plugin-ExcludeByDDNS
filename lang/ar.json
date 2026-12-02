@@ -1,1 +1,19 @@
-{}
+{
+    "ExcludeByDDNS": {
+        "CurrentExcludedIp": "عنوان IP المستبعد حاليًا لديك هو: %1$s (آخر تحديث: %2$s)",
+        "DDNSSettings": "إعدادات DDNS",
+        "DDNSSettingsDescription": "إعدادات استبعاد عنوان IP الديناميكي الخاص بك.",
+        "DDNSStatus": "حالة DDNS",
+        "DDNSUpdateExclusion": "استخدام تحديث DDNS لتحديث عنوان IP المستبعد",
+        "DDNSUpdateExclusionDesc": "استخدم عنوان URL التالي لاستبعاد عنوان IP الديناميكي الخاص بك باستخدام تحديث DDNS:",
+        "DDNSUpdateExclusionDesc2": "لا يلزم تقديم اسم مضيف أو اسم مستخدم أو كلمة مرور. اتركها فارغة أو اكتب أي شيء إذا كانت هناك قيمة مطلوبة.",
+        "Hostname": "اسم المضيف",
+        "HostnameError": "تعذّر تحديد عنوان IP لاسم المضيف المُعطى",
+        "HostnameExclusion": "استبعاد عنوان IP لاسم مضيف يُحدّث تلقائيًا",
+        "HostnameExclusionDesc": "إذا كنت تستخدم تحديث DDNS بالفعل لتحديث اسم مضيف محدد، فيمكنك استخدام اسم المضيف هذا لاستبعاد عنوان IP الخاص به.",
+        "HostnameExclusionDesc2": "سيستعلم التحديث عن عنوان IP لاسم المضيف كل ساعة",
+        "NoExclusionsSet": "لم يتم إعداد أي استبعادات لعناوين IP.",
+        "NoIpExcluded": "لم تستبعد أي عنوان IP بعد.",
+        "PluginDescription": "تتيح لك هذه الإضافة استبعاد عنوان IP ديناميكيًا باستخدام تحديث DDNS"
+    }
+}

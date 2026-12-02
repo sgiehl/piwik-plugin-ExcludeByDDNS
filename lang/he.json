@@ -1,1 +1,19 @@
-{}
+{
+    "ExcludeByDDNS": {
+        "CurrentExcludedIp": "כתובת ה-IP המוחרגת כעת היא: %1$s (עדכון אחרון: %2$s)",
+        "DDNSSettings": "הגדרות DDNS",
+        "DDNSSettingsDescription": "הגדרות להחרגת כתובת ה-IP הדינמית שלכם.",
+        "DDNSStatus": "מצב DDNS",
+        "DDNSUpdateExclusion": "שימוש בעדכון DDNS לרענון כתובת ה-IP המוחרגת",
+        "DDNSUpdateExclusionDesc": "יש להשתמש בכתובת ה-URL הבאה כדי להחריג את כתובת ה-IP הדינמית שלכם באמצעות עדכון DDNS:",
+        "DDNSUpdateExclusionDesc2": "אין צורך לספק שם מארח, שם משתמש או סיסמה. אפשר להשאיר אותם ריקים או להקליד ערך כלשהו אם נדרש ערך.",
+        "Hostname": "שם מארח",
+        "HostnameError": "לא ניתן לפתור את כתובת ה-IP של שם המארח שסופק",
+        "HostnameExclusion": "החרגת כתובת ה-IP של שם מארח המתעדכן אוטומטית",
+        "HostnameExclusionDesc": "אם אתם כבר משתמשים בעדכון DDNS לעדכון שם מארח מסוים, אפשר להשתמש בשם מארח זה כדי להחריג את כתובת ה-IP שלו.",
+        "HostnameExclusionDesc2": "העדכון יפתור את כתובת ה-IP של שם המארח מדי שעה",
+        "NoExclusionsSet": "לא הוגדרו החרגות של כתובות IP.",
+        "NoIpExcluded": "עדיין לא החרגתם כתובת IP כלשהי.",
+        "PluginDescription": "תוסף זה מאפשר להחריג כתובת IP באופן דינמי באמצעות עדכון DDNS"
+    }
+}
