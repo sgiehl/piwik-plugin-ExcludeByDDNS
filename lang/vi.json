@@ -1,5 +1,19 @@
 {
     "ExcludeByDDNS": {
-        "PluginDescription": "Plugin này cho phép bạn tự động loại trừ một IP sử dụng cập nhật DDNS"
+        "CurrentExcludedIp": "IP hiện bị loại trừ của bạn là: %1$s (cập nhật gần nhất: %2$s)",
+        "DDNSSettings": "Thiết lập DDNS",
+        "DDNSSettingsDescription": "Thiết lập để loại trừ địa chỉ IP động của bạn.",
+        "DDNSStatus": "Trạng thái DDNS",
+        "DDNSUpdateExclusion": "Dùng cập nhật DDNS để cập nhật IP bị loại trừ",
+        "DDNSUpdateExclusionDesc": "Dùng URL sau để loại trừ địa chỉ IP động của bạn bằng cập nhật DDNS:",
+        "DDNSUpdateExclusionDesc2": "Không cần cung cấp tên máy chủ, tên người dùng hoặc mật khẩu. Để trống hoặc nhập giá trị bất kỳ nếu bắt buộc phải có giá trị.",
+        "Hostname": "Tên máy chủ",
+        "HostnameError": "Không thể phân giải IP của tên máy chủ đã cho",
+        "HostnameExclusion": "Loại trừ IP của tên máy chủ được cập nhật tự động",
+        "HostnameExclusionDesc": "Nếu đã dùng cập nhật DDNS để cập nhật một tên máy chủ cụ thể, bạn có thể dùng tên máy chủ đó để loại trừ IP tương ứng.",
+        "HostnameExclusionDesc2": "Tác vụ cập nhật sẽ phân giải IP của tên máy chủ mỗi giờ",
+        "NoExclusionsSet": "Chưa thiết lập loại trừ IP nào.",
+        "NoIpExcluded": "Bạn chưa loại trừ IP nào.",
+        "PluginDescription": "Tiện ích này cho phép bạn loại trừ linh hoạt một IP bằng cập nhật DDNS"
     }
 }
