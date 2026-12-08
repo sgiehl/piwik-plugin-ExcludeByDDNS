@@ -1,7 +1,19 @@
 {
     "ExcludeByDDNS": {
+        "CurrentExcludedIp": "Sinu praegu välistatud IP-aadress on %1$s (viimane värskendus: %2$s)",
         "DDNSSettings": "DDNS seaded",
+        "DDNSSettingsDescription": "Seaded sinu dünaamilise IP-aadressi välistamiseks.",
         "DDNSStatus": "DDNS staatus",
-        "Hostname": "Hostinimi"
+        "DDNSUpdateExclusion": "Värskenda välistatud IP-aadressi DDNS-i värskenduse abil",
+        "DDNSUpdateExclusionDesc": "Kasuta järgmist URL-i, et välistada oma dünaamiline IP-aadress DDNS-i värskenduse abil:",
+        "DDNSUpdateExclusionDesc2": "Hostinime, kasutajanime ega salasõna pole vaja esitada. Jäta need tühjaks või sisesta mis tahes väärtus, kui välja täitmine on kohustuslik.",
+        "Hostname": "Hostinimi",
+        "HostnameError": "Antud hostinime IP-aadressi ei õnnestu lahendada",
+        "HostnameExclusion": "Välista automaatselt värskendatava hostinime IP-aadress",
+        "HostnameExclusionDesc": "Kui kasutad juba konkreetse hostinime värskendamiseks DDNS-i värskendust, saad seda hostinime kasutada selle IP-aadressi välistamiseks.",
+        "HostnameExclusionDesc2": "Värskendus lahendab hostinime IP-aadressi iga tunni järel",
+        "NoExclusionsSet": "IP-aadresside välistamisi pole seadistatud.",
+        "NoIpExcluded": "Sa pole veel ühtegi IP-aadressi välistanud.",
+        "PluginDescription": "See lisatarkvara võimaldab IP-aadressi DDNS-i värskenduse abil dünaamiliselt välistada"
     }
 }
