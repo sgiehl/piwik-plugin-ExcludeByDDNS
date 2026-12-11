@@ -1,1 +1,19 @@
-{}
+{
+    "ExcludeByDDNS": {
+        "CurrentExcludedIp": "L-IP eskluż tiegħek bħalissa huwa: %1$s (l-aħħar aġġornament: %2$s)",
+        "DDNSSettings": "Issettjar tad-DDNS",
+        "DDNSSettingsDescription": "Issettjar biex teskludi l-indirizz IP dinamiku tiegħek.",
+        "DDNSStatus": "Status tad-DDNS",
+        "DDNSUpdateExclusion": "Uża aġġornament DDNS biex taġġorna l-IP eskluż",
+        "DDNSUpdateExclusionDesc": "Uża l-URL li ġej biex teskludi l-indirizz IP dinamiku tiegħek permezz ta' aġġornament DDNS:",
+        "DDNSUpdateExclusionDesc2": "M'hemmx bżonn tipprovdi hostname, isem tal-utent jew password. Ħallihom vojta jew ikteb kwalunkwe ħaġa jekk ikun meħtieġ valur.",
+        "Hostname": "Isem tal-host",
+        "HostnameError": "Ma jistax jiġi riżolt l-IP tal-hostname mogħti",
+        "HostnameExclusion": "Eskludi l-IP ta' hostname aġġornat awtomatikament",
+        "HostnameExclusionDesc": "Jekk diġà qed tuża aġġornament DDNS biex taġġorna hostname speċifiku, tista' tuża dan il-hostname biex teskludi l-IP tiegħu.",
+        "HostnameExclusionDesc2": "L-aġġornament jirriżolvi l-IP tal-hostname kull siegħa",
+        "NoExclusionsSet": "M'hemm l-ebda esklużjoni ta' IP issettjata.",
+        "NoIpExcluded": "Għadek ma eskludejt l-ebda IP.",
+        "PluginDescription": "Dan il-plugin jippermettilek teskludi IP b'mod dinamiku permezz ta' aġġornament DDNS"
+    }
+}
