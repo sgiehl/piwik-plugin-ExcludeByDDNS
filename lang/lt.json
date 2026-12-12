@@ -1,7 +1,19 @@
 {
     "ExcludeByDDNS": {
+        "CurrentExcludedIp": "Šiuo metu neįtraukiamas jūsų IP adresas: %1$s (paskutinį kartą atnaujinta: %2$s)",
         "DDNSSettings": "DDNS nustatymai",
+        "DDNSSettingsDescription": "Dinaminio IP adreso neįtraukimo nustatymai.",
         "DDNSStatus": "DDNS Būsena",
-        "Hostname": "Pagrindinio kompiuterio vardas"
+        "DDNSUpdateExclusion": "Atnaujinti neįtraukiamą IP adresą naudojant DDNS atnaujinimą",
+        "DDNSUpdateExclusionDesc": "Naudokite šį URL, kad neįtrauktumėte savo dinaminio IP adreso naudodami DDNS atnaujinimą:",
+        "DDNSUpdateExclusionDesc2": "Serverio vardo, naudotojo vardo ar slaptažodžio pateikti nereikia. Palikite šiuos laukus tuščius arba įveskite bet ką, jei reikšmė privaloma.",
+        "Hostname": "Pagrindinio kompiuterio vardas",
+        "HostnameError": "Nepavyko nustatyti nurodyto serverio vardo IP adreso",
+        "HostnameExclusion": "Neįtraukti automatiškai atnaujinamo serverio vardo IP adreso",
+        "HostnameExclusionDesc": "Jei jau naudojate DDNS atnaujinimą konkrečiam serverio vardui atnaujinti, galite naudoti šį vardą jo IP adresui neįtraukti.",
+        "HostnameExclusionDesc2": "Atnaujinant serverio vardo IP adresas bus nustatomas kas valandą",
+        "NoExclusionsSet": "Nenustatytas nė vienas neįtraukiamas IP adresas.",
+        "NoIpExcluded": "Dar nenustatėte nė vieno neįtraukiamo IP adreso.",
+        "PluginDescription": "Šis įskiepis leidžia dinamiškai neįtraukti IP adreso naudojant DDNS atnaujinimą"
     }
 }

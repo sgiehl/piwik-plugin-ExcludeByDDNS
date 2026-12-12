@@ -1,1 +1,19 @@
-{}
+{
+    "ExcludeByDDNS": {
+        "CurrentExcludedIp": "A jelenleg kizárt IP-címe: %1$s (utolsó frissítés: %2$s)",
+        "DDNSSettings": "DDNS-beállítások",
+        "DDNSSettingsDescription": "A dinamikus IP-cím kizárásának beállításai.",
+        "DDNSStatus": "DDNS-állapot",
+        "DDNSUpdateExclusion": "DDNS-frissítés használata a kizárt IP-cím frissítéséhez",
+        "DDNSUpdateExclusionDesc": "Használja az alábbi URL-címet a dinamikus IP-cím DDNS-frissítéssel történő kizárásához:",
+        "DDNSUpdateExclusionDesc2": "Nem szükséges állomásnevet, felhasználónevet vagy jelszót megadni. Hagyja üresen ezeket a mezőket, vagy írjon be bármit, ha kötelező értéket megadni.",
+        "Hostname": "Állomásnév",
+        "HostnameError": "Nem sikerült feloldani a megadott állomásnév IP-címét",
+        "HostnameExclusion": "Egy automatikusan frissített állomásnév IP-címének kizárása",
+        "HostnameExclusionDesc": "Ha már használ DDNS-frissítést egy adott állomásnév frissítéséhez, ezzel az állomásnévvel kizárhatja a hozzá tartozó IP-címet.",
+        "HostnameExclusionDesc2": "A frissítés óránként feloldja az állomásnév IP-címét",
+        "NoExclusionsSet": "Nincs beállítva IP-cím-kizárás.",
+        "NoIpExcluded": "Még nem zárt ki egyetlen IP-címet sem.",
+        "PluginDescription": "Ez a bővítmény lehetővé teszi egy IP-cím dinamikus kizárását DDNS-frissítéssel."
+    }
+}
