@@ -1,5 +1,19 @@
 {
     "ExcludeByDDNS": {
-        "Hostname": "Resursdatora nosaukums"
+        "CurrentExcludedIp": "Pašlaik izslēgtā IP adrese: %1$s (pēdējais atjauninājums: %2$s)",
+        "DDNSSettings": "DDNS iestatījumi",
+        "DDNSSettingsDescription": "Iestatījumi jūsu dinamiskās IP adreses izslēgšanai.",
+        "DDNSStatus": "DDNS statuss",
+        "DDNSUpdateExclusion": "Izmantot DDNS atjauninājumu, lai atjauninātu izslēgto IP adresi",
+        "DDNSUpdateExclusionDesc": "Izmantojiet šo URL, lai izslēgtu savu dinamisko IP adresi ar DDNS atjauninājumu:",
+        "DDNSUpdateExclusionDesc2": "Resursdatora nosaukums, lietotājvārds un parole nav jānorāda. Atstājiet tos tukšus vai ierakstiet jebko, ja vērtība ir obligāta.",
+        "Hostname": "Resursdatora nosaukums",
+        "HostnameError": "Nevar noteikt norādītā resursdatora nosaukuma IP adresi",
+        "HostnameExclusion": "Izslēgt automātiski atjaunināta resursdatora nosaukuma IP adresi",
+        "HostnameExclusionDesc": "Ja jau izmantojat DDNS atjauninājumu, lai atjauninātu konkrētu resursdatora nosaukumu, varat izmantot šo nosaukumu, lai izslēgtu tā IP adresi.",
+        "HostnameExclusionDesc2": "Atjaunināšanas laikā resursdatora nosaukuma IP adrese tiks noteikta katru stundu",
+        "NoExclusionsSet": "Nav iestatīti IP adrešu izņēmumi.",
+        "NoIpExcluded": "Jūs vēl neesat izslēdzis nevienu IP adresi.",
+        "PluginDescription": "Šis spraudnis ļauj dinamiski izslēgt IP adresi, izmantojot DDNS atjauninājumu"
     }
 }
