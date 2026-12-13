@@ -1,19 +1,19 @@
 {
     "ExcludeByDDNS": {
-        "PluginDescription": "Ta wtyczka pozwala Ci dynamicznie wykluczyć adres IP przy pomocy aktualizowanego DDNS",
-        "DDNSSettings": "Ustawienia DDNS",
-        "DDNSStatus": "Status DDNS",
-        "DDNSSettingsDescription": "Tu zmienisz ustawienia wykorzystywane do wykluczania dynamicznego adresu IP.",
         "CurrentExcludedIp": "Twój obecnie wykluczony adres IP to: %1$s (ostatnia aktualizacja %2$s)",
-        "NoIpExcluded": "Obecnie żaden adres IP nie jest wykluczany.",
-        "DDNSUpdateExclusion": "Użyj aktualizacji DDNS aby odświeżyć wykluczany adres IP",
-        "DDNSUpdateExclusionDesc": "W celu wykluczenia Twojego dynamicznego adresu IP korzystając z aktualizacji DDNS, użyj następującego adresu URL:",
-        "DDNSUpdateExclusionDesc2": "Nie trzeba podawać żadnych innych danych takich jak nazwa hosta, nazwa użytkownika czy hasła. Pozostaw je puste lub wpisz cokolwiek jeśli wartość jest wymagana.",
-        "HostnameExclusion": "Użyj automatycznie aktualizowanej nazwy hosta w celu odświeżenia wykluczonego adresu IP",
-        "HostnameExclusionDesc": "Jeżeli już korzystasz z aktualizacji DDNS, aby aktualizować konkretną nazwę hosta, możesz jej użyć do odświeżania wykluczonego adresu IP.",
-        "HostnameExclusionDesc2": "Aktualizacja będzie wykonywana cyklicznie co godzinę rozwiązując nazwę hosta do adresu IP",
-        "NoExclusionsSet": "Nie skonfigurowano żadnych wykluczeń.",
+        "DDNSSettings": "Ustawienia DDNS",
+        "DDNSSettingsDescription": "Ustawienia wykluczania Twojego dynamicznego adresu IP.",
+        "DDNSStatus": "Status DDNS",
+        "DDNSUpdateExclusion": "Użyj aktualizacji DDNS, aby odświeżyć wykluczony adres IP",
+        "DDNSUpdateExclusionDesc": "Użyj następującego adresu URL, aby wykluczyć swój dynamiczny adres IP za pomocą aktualizacji DDNS:",
+        "DDNSUpdateExclusionDesc2": "Nie trzeba podawać nazwy hosta, nazwy użytkownika ani hasła. Pozostaw te pola puste lub wpisz dowolny tekst, jeśli wartość jest wymagana.",
         "Hostname": "Nazwa hosta",
-        "HostnameError": "Nie udało się rozwiązać adresu IP dla podanej nazwy hosta"
+        "HostnameError": "Nie udało się rozwiązać adresu IP dla podanej nazwy hosta",
+        "HostnameExclusion": "Wyklucz adres IP automatycznie aktualizowanej nazwy hosta",
+        "HostnameExclusionDesc": "Jeśli już używasz aktualizacji DDNS do aktualizowania określonej nazwy hosta, możesz użyć tej nazwy hosta do wykluczenia jej adresu IP.",
+        "HostnameExclusionDesc2": "Aktualizacja będzie co godzinę ustalać adres IP nazwy hosta",
+        "NoExclusionsSet": "Nie skonfigurowano żadnych wykluczeń adresów IP.",
+        "NoIpExcluded": "Nie wykluczono jeszcze żadnego adresu IP.",
+        "PluginDescription": "Ta wtyczka umożliwia dynamiczne wykluczanie adresu IP za pomocą aktualizacji DDNS"
     }
 }
